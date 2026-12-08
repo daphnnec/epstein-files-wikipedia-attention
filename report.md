@@ -107,7 +107,7 @@ This helps explain the contrast between Andrew and Trump. Andrew's views rose to
 
 *Each dot is one person; people mentioned in more emails did not clearly see bigger or smaller jumps in Wikipedia attention after the releases (Spearman ρ = 0.08).*
 
-The Spearman correlation between email mentions and biggest disruption was 0.08, essentially no relationship. The clearest example is the top of the mentions list. Woody Allen matched 18,577 emails, more than anyone else, but his biggest disruption was only 3.7×. Kathryn Ruemmler matched a similar 15,782 emails and had a disruption of 127×. Larry Summers, with the biggest disruption of all, matched about 8,000.
+The Spearman correlation between email mentions and biggest disruption was 0.08, essentially no relationship. Splitting the group at the median number of mentions, the more-mentioned half did have a higher median disruption (15.4× against 8.4×), but with only about 15 people per group a split like this can shift a lot with one or two people, and the rank correlation across all 31 people shows no consistent pattern. The clearest example is the top of the mentions list. Woody Allen matched 18,577 emails, more than anyone else, but his biggest disruption was only 3.7×. Kathryn Ruemmler matched a similar 15,782 emails and had a disruption of 127×. Larry Summers, with the biggest disruption of all, matched about 8,000.
 
 Woody Allen's count should be read with caution, because his search pattern also matched the word "woody" on its own. Even setting him aside, the pattern holds: how often a name appears in the files did not predict how much the public looked that person up. This suggests that attention followed what news coverage chose to highlight, though my data cannot test that directly.
 
@@ -159,4 +159,4 @@ If I continued this project, I would take a random sample of everyone named in t
 
 ## AI Use
 
-I used AI to help format my thoughts into the proposal, to help write the collection, cleaning and analysis code, and to help draft and edit this report. All numbers come from my own notebooks and data.
+I used AI to help format my thoughts into the proposal, to help write the collection, cleaning and analysis code, and to help draft and edit this report. All numbers come from my own notebooks and data. I also used AI to restore my earlier repository after I deleted it by mistake, and to merge its commit history into this one.
