@@ -54,6 +54,6 @@ Run `notebooks/02_collect_and_clean.ipynb` (about 10 minutes), then `notebooks/0
 
 ## AI Use
 
-I used AI to help me format my thoughts into the proposal and to help write the collection, cleaning, and analysis code.
+I used AI to help format my thoughts into the proposal, to help write the collection, cleaning and analysis code, and to help draft and edit this report. All numbers come from my own notebooks and data. I also used AI to restore my earlier repository after I deleted it by mistake, and to merge its commit history into this one.
 
 Started as a project for a web data science course at CU Boulder.
