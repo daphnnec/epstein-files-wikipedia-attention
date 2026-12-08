@@ -1,7 +1,20 @@
-# INFO-4617 Final Project Proposal
+# Project Proposal
 
 **Daphnne Chacon**
-INFO-4617: Web Data Science, CU Boulder
+
+## Revision after feedback
+
+My original proposal (below) offered two ideas. Based on feedback, I combined them into one project: using Wikipedia pageviews (the approach from Idea A) to study the people named in the Epstein files (Idea B). The final research questions are:
+
+1. Which public figures named in the Epstein files had the biggest disruption to their Wikipedia attention after the files were released?
+2. Were people mentioned more often in the released emails disrupted more?
+3. Do their Wikipedia articles still mention Epstein today, or were those mentions removed?
+
+The data, methods and ethics for the final version are described in the [README](README.md) and [report](report.md).
+
+---
+
+## Original proposal
 
 I am proposing two possible projects and would welcome feedback on which is stronger.
 
