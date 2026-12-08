@@ -52,6 +52,10 @@ pip install -r requirements.txt
 
 Run `notebooks/02_collect_and_clean.ipynb` (about 10 minutes), then `notebooks/03_analysis.ipynb`.
 
+## Presentation
+
+The slides from my class presentation (submitted separately during Thanksgiving week) are in [presentation/slides.pdf](presentation/slides.pdf).
+
 ## AI Use
 
 I used AI to help format my thoughts into the proposal, to help write the collection, cleaning and analysis code, and to help draft and edit the report. All numbers come from my own notebooks and data. I also used AI to restore my earlier repository after I deleted it by mistake, and to merge its commit history into this one.
